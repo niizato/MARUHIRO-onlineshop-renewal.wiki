@@ -1,7 +1,7 @@
 管理者
 ユーザー名　MARUHIRO
 表示名 マルヒロ
-メール　[design@hasamiyaki.Jp](mailto:design@hasamiyaki.Jo)
+メール　[design@hasamiyaki.jp](mailto:design@hasamiyaki.Jo)
 PASS　WeFuiuLLJo)H6icAq7v7&k#f
 
 編集者1
